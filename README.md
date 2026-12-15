@@ -1,6 +1,6 @@
 # Neural Practice
 
-Learn artificial neural networks from first principles, one independent experiment at a time. Python 3 standard library only for the first three experiments.
+Learn artificial neural networks from first principles, one independent experiment at a time. Python 3 standard library only for the first four experiments.
 
 ## Experiments
 
@@ -8,7 +8,8 @@ Learn artificial neural networks from first principles, one independent experime
 |---|---|---|
 | [01](experiments/01_single_neuron/) | Anatomy of a single neuron and forward propagation | Complete |
 | [02](experiments/02_learning_neuron/) | Supervised learning, binary cross-entropy and batch gradient descent | Complete |
-| [03](experiments/03_xor_limitation/) | XOR and the limitations of a single neuron | Implemented |
+| [03](experiments/03_xor_limitation/) | XOR and the limitations of a single neuron | Complete |
+| [04](experiments/04_connected_neurons/) | Connected neurons and XOR | Implemented |
 
 Run from the repository root:
 
@@ -16,6 +17,7 @@ Run from the repository root:
 python3 experiments/01_single_neuron/neuron.py
 python3 experiments/02_learning_neuron/neuron.py --learning-rate 1.0 --epochs 1000 --seed 42
 python3 experiments/03_xor_limitation/neuron.py --learning-rate 1.0 --epochs 1000 --seed 42
+python3 experiments/04_connected_neurons/neuron.py --learning-rate 1.0 --epochs 10000 --seed 42
 ```
 
 ## Learning principles
@@ -27,6 +29,6 @@ python3 experiments/03_xor_limitation/neuron.py --learning-rate 1.0 --epochs 100
 
 ## Future roadmap (not implemented)
 
-Save and reload trained parameters; connected neurons; backpropagation; deep networks; image recognition; embeddings and latent space; generative language models; attention and transformers; mechanistic interpretability; neuralese.
+Save and reload trained parameters; backpropagation in depth; deep networks; image recognition; embeddings and latent space; generative language models; attention and transformers; mechanistic interpretability; neuralese.
 
 The initial files are functional reconstructions of the original local experiments, not verbatim copies.
